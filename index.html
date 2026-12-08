@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#112b2d">
+  <title>iPad Rescue Lab | Minecraft Education 授業サポート</title>
+  <meta name="description" content="iPad のタッチ操作と外付けキーボード、Minecraft Education の授業中の困りごとをケース演習で学ぶ。">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">▦</span><span>iPad <strong>Rescue Lab</strong></span></a>
+    <nav aria-label="ページ内の案内"><a href="#controls">操作早見表</a><a href="#practice">操作を試す</a><a href="#emergency">緊急対応</a><a href="#cases">ケース演習</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Minecraft Education · 講師向け教材</span>
+        <h1>「どこを押せばいい？」に<br><em>画面を見て</em>答える。</h1>
+        <p>iPad の生徒を授業中に支えるための操作ガイドとトラブル演習。症状を観察し、一手ずつ確認します。</p>
+        <div class="hero-actions"><a class="button primary" href="#cases">演習を始める</a><a class="button ghost" href="#controls">操作を調べる</a></div>
+      </div>
+      <div class="hero-panel" aria-label="対応の手順">
+        <div class="panel-top"><span class="panel-lights" aria-hidden="true">● ● ●</span><span>授業中の診断メモ</span></div>
+        <div class="flow-row"><span>01</span><div><strong>観察</strong><small>今、どの画面が見えていますか？</small></div></div>
+        <div class="flow-row"><span>02</span><div><strong>一手だけ操作</strong><small>入力場所・方法を一つ変える</small></div></div>
+        <div class="flow-row"><span>03</span><div><strong>確認</strong><small>画面はどう変わりましたか？</small></div></div>
+        <div class="panel-foot">タッチとキーボードの動作を分けて判断します。</div>
+      </div>
+    </section>
+    <section class="mode-section" aria-labelledby="mode-title">
+      <div><span class="eyebrow">まず環境を選択</span><h2 id="mode-title">生徒は何で操作していますか？</h2></div>
+      <div class="mode-group" role="group" aria-label="入力環境">
+        <button type="button" class="mode active" data-mode="all" aria-pressed="true">すべて</button>
+        <button type="button" class="mode" data-mode="touch" aria-pressed="false">iPad 単体</button>
+        <button type="button" class="mode" data-mode="keyboard" aria-pressed="false">iPad ＋ キーボード</button>
+      </div>
+      <p class="mode-note">外付けキーボードの有線・Bluetooth・Smart Connector は接続方法が異なります。ゲームの移動キーは端末で動作を確認してください。</p>
+    </section>
+    <section id="controls" class="section">
+      <div class="section-head"><span class="eyebrow">すぐに案内する</span><h2>操作早見表</h2><p>まずはこのタッチ操作で授業を進められます。配置はアプリの設定やバージョンで変わる場合があります。</p></div>
+      <div class="control-grid">
+        <article class="control-card"><span class="control-symbol">↑ ↓ ← →</span><h3>歩く・走る</h3><p>左側の矢印を押す。走るときは上矢印を二度押しして長押し。</p></article>
+        <article class="control-card"><span class="control-symbol">◎</span><h3>向きを変える</h3><p>景色の部分に指を置いて動かす。方向ボタンとは別の操作。</p></article>
+        <article class="control-card"><span class="control-symbol">◌</span><h3>置く／壊す</h3><p>置く・使うなら短くタップ。壊すなら対象を長押し。</p></article>
+        <article class="control-card"><span class="control-symbol">↥ ↥</span><h3>ジャンプ／飛ぶ</h3><p>ジャンプは一度押し。クリエイティブで飛ぶときは二度押し。</p></article>
+        <article class="control-card"><span class="control-symbol">☰</span><h3>持ち物</h3><p>画面の三点ボタンからインベントリを開く。選ぶアイテムはホットバーをタップ。</p></article>
+        <article class="control-card"><span class="control-symbol">⌁</span><h3>チャット／コマンド</h3><p>吹き出しをタップして入力欄を選ぶ。コマンドの先頭は半角の /。</p></article>
+        <article class="control-card"><span class="control-symbol">⌘</span><h3>MakeCode</h3><p>上部の Agent アイコンから Code Builder を開く。</p></article>
+        <article class="control-card"><span class="control-symbol">⌃ Space</span><h3>物理キーボード</h3><p>Control＋Space で入力言語を切り替える。まず文字入力欄で確認。</p></article>
+      </div>
+      <p class="source-line">操作の根拠：<a href="https://edusupport.minecraft.net/hc/en-us/articles/360055370012-Touch-Controls-for-Minecraft-Education" target="_blank" rel="noopener noreferrer">Minecraft Education 公式タッチ操作</a>・<a href="https://edusupport.minecraft.net/hc/en-us/articles/360047116992-Code-Builder-in-Minecraft-Education" target="_blank" rel="noopener noreferrer">Code Builder</a></p>
+    </section>
+    <section id="practice" class="section practice-section">
+      <div class="section-head"><span class="eyebrow">画面で試す</span><h2>30 秒の操作練習</h2><p>授業中の説明を短くするため、押す場所と言い方を試せます。下の模型は操作のイメージで、実際のゲーム画面ではありません。</p></div>
+      <div class="practice-grid">
+        <div class="tablet-frame">
+          <div class="tablet-screen">
+            <div class="mock-top"><span>PAUSE</span><button id="mock-chat" type="button" aria-label="チャットを開く">吹き出し</button><button id="mock-agent" type="button">Agent</button></div>
+            <button id="mock-block" type="button" class="mock-block" aria-label="対象ブロック。短くタップで設置、長押しで破壊">□<span>ブロック</span></button>
+            <div class="mock-move" aria-label="移動ボタン"><button type="button" data-move="前進">↑</button><div><button type="button" data-move="左移動">←</button><button type="button" data-move="後退">↓</button><button type="button" data-move="右移動">→</button></div></div>
+            <button id="mock-jump" type="button" class="mock-jump">ジャンプ</button>
+            <div class="mock-chatbox" id="mock-chatbox" hidden><label for="mock-input">チャットとコマンド</label><input id="mock-input" type="text" placeholder="/time set day"><button id="mock-send" type="button">送信</button></div>
+          </div>
+        </div>
+        <div class="practice-copy"><span class="tiny-label">試してみよう</span><h3 id="practice-title">左の矢印で前に進む</h3><p id="practice-message" role="status" aria-live="polite">タブレットの上向き矢印を押してみてください。</p><ol class="practice-steps"><li>画面左の上矢印を押す</li><li>ブロックを短くタップ／長押しする</li><li>吹き出しからコマンドを入力する</li></ol><p class="practice-warning">模型ではキーボードの W に移動を割り当てていません。実機での対応を確かめてください。</p></div>
+      </div>
+    </section>
+    <section id="emergency" class="section emergency-section">
+      <div class="section-head"><span class="eyebrow">授業中にすぐ見る</span><h2>緊急対応ガイド</h2><p>最初の確認だけを短くまとめました。状況が違う場合はケース演習で原因を絞ってください。</p></div>
+      <div class="emergency-grid">
+        <details><summary>文字・コマンドが入らない</summary><ol><li>チャットの吹き出しを開き、入力欄をタップ。</li><li>画面キーボードか物理キーボードで a を一文字入力。</li><li>コマンドなら半角の / を確認して送信。</li></ol><p>送信後のエラー文を一緒に読みます。</p></details>
+        <details><summary>動けない・置けない</summary><ol><li>メニューやチャットを閉じ、ゲーム画面へ戻る。</li><li>左の方向ボタンで移動を試す。</li><li>設置は短くタップ、破壊は長押し。</li></ol><p>タッチで動くかを先に確かめます。</p></details>
+        <details><summary>MakeCode が開かない</summary><ol><li>ゲーム画面上部の Agent アイコンを探す。</li><li>見えない場合はワールドの Code Builder 設定を確認。</li><li>開けたら実行するプログラムを確認。</li></ol><p>文字のコードではスマート句読点も確認します。</p></details>
+        <details><summary>ワールドが取り込めない</summary><ol><li>ファイル名の末尾が .mcworld か確認。</li><li>iCloud の Downloads なら「この iPad 内」へ移動。</li><li>ファイルを Minecraft Education で開く。</li></ol><p>既存のワールドは削除しません。</p></details>
+        <details><summary>マルチプレイに入れない</summary><ol><li>ホストが開催中か、参加コードが新しいか確認。</li><li>全員の Minecraft Education の版と Microsoft 365 の組織を確認。</li><li>iPad の「ローカルネットワーク」許可と通信を確認。</li></ol><p>ホストが落ちた場合は再ホスト後の新しいコードを使います。</p></details>
+        <details><summary>外付けキーボードが反応しない</summary><ol><li>Bluetooth・Smart Connector・有線の方式を特定。</li><li>接続を確かめる。有線ならロック解除と許可表示も確認。</li><li>チャット欄で一文字入力し、日本語入力なら Control＋Space で切り替える。</li></ol><p>文字が打てても W キーで歩けるとは限りません。</p></details>
+      </div>
+    </section>
+    <section id="cases" class="section cases-section">
+      <div class="section-head"><span class="eyebrow">観察 → 操作 → 確認</span><h2>ケース演習</h2><p>授業中に聞こえる言葉から探し、最初の一手を選びます。</p></div>
+      <div class="case-toolbar">
+        <label class="search-label" for="search">症状を探す<input id="search" type="search" placeholder="例：全角、ワールド、W、Bluetooth"></label>
+        <div class="progress"><strong id="progress-count">0 / 23</strong><span>正解したケース</span></div>
+      </div>
+      <div id="case-list" class="case-list"></div>
+      <p id="empty" class="empty" hidden>一致するケースがありません。検索語か入力環境を変えてください。</p>
+    </section>
+    <section class="closing">
+      <h2>迷ったら、画面を一緒に見ます。</h2>
+      <p>「どこを押したか」と「押した後に何が変わったか」を一つずつ聞くと、原因を絞れます。端末固有の挙動は授業で確認した記録を足していきます。</p>
+      <a href="#top">ページの上へ戻る</a>
+    </section>
+  </main>
+  <footer><span>iPad Rescue Lab · Minecraft Education の非公式講師教材</span><span>2026.12 · v0.2</span></footer>
+  <script src="./cases.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
