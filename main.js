@@ -64,7 +64,7 @@
             feedback.innerHTML = `<strong>正解。次の確認まで進めましょう。</strong><p>${item.why}</p><div class="say"><span>そのまま伝えるなら</span><blockquote>${item.say}</blockquote></div><a href="${source.url}" target="_blank" rel="noopener noreferrer">根拠：${source.label}</a>`;
             choices.querySelectorAll("button").forEach(b => { b.disabled = true; });
           } else {
-            feedback.textContent = "その操作で変わるのはどこでしょう？「まず見る」の手がかりを確認して、もう一度選んでください。";
+            feedback.textContent = item.wrong?.[index] || "その操作で変わるのはどこでしょう？「まず見る」の手がかりを確認して、もう一度選んでください。";
           }
         });
         button.dataset.index = String(index);
