@@ -86,44 +86,4 @@
   search.addEventListener("input", render);
   render();
 
-  const practiceTitle = document.getElementById("practice-title");
-  const practiceMessage = document.getElementById("practice-message");
-  function practice(title, message) { practiceTitle.textContent = title; practiceMessage.textContent = message; }
-  document.querySelectorAll("[data-move]").forEach(button => button.addEventListener("click", () =>
-    practice(`${button.dataset.move}できました`, "移動の矢印を押す、と短く伝えてみましょう。")
-  ));
-  const block = document.getElementById("mock-block");
-  let longPress = false;
-  let timer;
-  function cancelTimer() { clearTimeout(timer); }
-  block.addEventListener("pointerdown", () => {
-    longPress = false;
-    timer = setTimeout(() => { longPress = true; practice("長押し：壊す", "ブロックを押し続けると破壊の操作です。"); }, 500);
-  });
-  block.addEventListener("pointerup", cancelTimer);
-  block.addEventListener("pointercancel", cancelTimer);
-  block.addEventListener("pointerleave", cancelTimer);
-  block.addEventListener("click", () => {
-    if (!longPress) practice("短くタップ：置く・使う", "設置したい場所を一回だけ押す、と案内します。");
-  });
-  let lastJump = 0;
-  document.getElementById("mock-jump").addEventListener("click", () => {
-    const now = Date.now();
-    practice(now - lastJump < 550 ? "二度押し：飛ぶ" : "一度押し：ジャンプ", now - lastJump < 550 ? "クリエイティブではジャンプを二度押しすると飛べます。" : "続けてもう一度押すと、クリエイティブで飛ぶ操作になります。");
-    lastJump = now;
-  });
-  const chatbox = document.getElementById("mock-chatbox");
-  document.getElementById("mock-chat").addEventListener("click", () => {
-    chatbox.hidden = false;
-    document.getElementById("mock-input").focus();
-    practice("チャットを開きました", "入力欄を選んでから文字を打ちます。");
-  });
-  document.getElementById("mock-agent").addEventListener("click", () => practice("Code Builder を開く", "実際のゲームでは画面上部の Agent アイコンを押します。"));
-  document.getElementById("mock-send").addEventListener("click", () => {
-    const value = document.getElementById("mock-input").value.trim();
-    practice(value.startsWith("/") ? "半角の / で送信" : value.startsWith("／") ? "先頭が全角です" : "チャットを送信", value.startsWith("／") ? "最初の「／」を半角の「/」へ変えてください。" : value ? "入力と送信の両方を確認できました。" : "まず入力欄へ文字を入れてください。");
-  });
-  document.getElementById("mock-input").addEventListener("keydown", event => {
-    if (event.key === "Enter") document.getElementById("mock-send").click();
-  });
 })();
